@@ -4,7 +4,9 @@ const projects = [
     name: "Hoop Glider",
     emoji: "🛩️",
     image: "images/00-cover.png",
-    description: "A paper-and-straw glider that really flies!",
-    pdf: "pdf/hoop-glider.pdf"
+    description: "Build a paper-and-straw glider that really flies! Explore how simple designs can travel through the air.",
+    pdf: "pdf/hoop-glider.pdf",
+    difficulty: "Beginner",
+    category: "Flight & Motion"
   }
 ];
