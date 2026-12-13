@@ -2,22 +2,82 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Straw Bots Lab</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Straw Bots Lab | Build. Explore. Invent.</title>
+
+  <meta name="description" content="A playful robotics workshop for curious young builders. Explore hands-on projects and start creating!">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="projects.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
+
 <body>
-  <header>
-    <h1>🤖 Straw Bots Lab</h1>
-    <p>Pick a project and start building!</p>
+
+  <header class="hero">
+    <nav class="navbar">
+      <a class="brand" href="./">
+        <span class="brand-icon">🤖</span>
+        Straw Bots Lab
+      </a>
+      <span class="nav-tag">A little workshop for big ideas</span>
+    </nav>
+
+    <div class="hero-content">
+      <div class="eyebrow">WELCOME, LITTLE INVENTOR!</div>
+
+      <h1>Think it.<br><span>Build it.</span> Make it move.</h1>
+
+      <p>
+        Explore fun hands-on projects, discover how things work
+        and turn simple materials into amazing inventions.
+      </p>
+
+      <a href="#projects" class="hero-button">
+        Explore Projects <span>↓</span>
+      </a>
+    </div>
+
+    <div class="hero-decoration decoration-one">⚙️</div>
+    <div class="hero-decoration decoration-two">🚀</div>
   </header>
 
-  <main id="project-grid"></main>
+  <main>
+    <section class="projects-section" id="projects">
 
-  <footer>Made with straws, balloons and curiosity ✨</footer>
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">THE WORKSHOP</div>
+          <h2>Choose your next build</h2>
+          <p>Pick a project, gather your materials and get building!</p>
+        </div>
 
-  <script src="projects.js"></script>
-  <script src="script.js"></script>
+        <span class="project-count" id="project-count">0 PROJECTS</span>
+      </div>
+
+      <div id="project-grid" class="project-grid">
+        <p class="loading">Getting the workshop ready...</p>
+      </div>
+
+    </section>
+
+    <section class="bottom-note">
+      <span>💡</span>
+      <div>
+        <h3>Curiosity is the first tool.</h3>
+        <p>Observe. Understand. Build. Experiment. Invent.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">🤖 Straw Bots Lab</div>
+    <p>Made with straws, creativity and curiosity.</p>
+    <span>Keep building. Keep wondering. ✨</span>
+  </footer>
+
 </body>
 </html>
